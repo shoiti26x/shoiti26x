@@ -2,12 +2,12 @@
 
 <img align="right" top="0" height="190" src="https://i.pinimg.com/originals/12/0c/de/120cde594fc60421bd5b871dc5c18a55.gif"/>
 
-🤖 **Software Engineering Student | Python · AI · Automation**  
+🤖 **Software Engineering Student | Python · AI · Linux**  
 🇧🇷 São Paulo, Brazil
 
 I'm a Software Engineering student focused on **Python** and **Artificial Intelligence**, especially **generative AI** and **automation**. I like turning repetitive work into code that runs on its own.
 
-I have experience with **LLM APIs (Google Gemini)**, **Streamlit**, **data analysis**, **automation**, **SQL**, **Git**, and automated testing, plus a backend foundation in **Java** and **Spring Boot**.
+I have experience with **LLM APIs (Google Gemini)**, **Streamlit**, **data analysis**, **automation**, **SQL**, **Git**, and automated testing, and I use **Linux** as my daily environment.
 
 I enjoy building practical projects, solving problems, and continuously improving my technical skills.
 
@@ -52,7 +52,6 @@ I enjoy building practical projects, solving problems, and continuously improvin
 
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" title="Python" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" title="Java" alt="Java"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" title="HTML5" alt="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" title="CSS3" alt="CSS3"/>
 </p>
@@ -64,7 +63,6 @@ I enjoy building practical projects, solving problems, and continuously improvin
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" title="Git" alt="Git"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" title="GitHub" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="40" title="IntelliJ IDEA" alt="IntelliJ IDEA"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" title="Visual Studio Code" alt="Visual Studio Code"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40" title="Postman" alt="Postman"/>
 </p>
@@ -74,7 +72,6 @@ I enjoy building practical projects, solving problems, and continuously improvin
 ## ⚙️ Backend
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40" title="Spring Boot" alt="Spring Boot"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" title="MySQL" alt="MySQL"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" title="FastAPI" alt="FastAPI"/>
 </p>
@@ -104,15 +101,14 @@ I enjoy building practical projects, solving problems, and continuously improvin
 
 - Python
 - Generative AI & LLM APIs (Gemini)
+- Linux (Fedora)
 - Streamlit
 - FastAPI
 - Pandas & Plotly
 - SQL & MySQL
-- Java & Spring Boot
 - REST APIs
 - Automated testing & CI (GitHub Actions)
 - Git & GitHub
-- Linux (Fedora)
 - Object-Oriented Programming
 - Clean Code
 
