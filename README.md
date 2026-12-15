@@ -13,6 +13,16 @@ I enjoy building practical projects, solving problems, and continuously improvin
 
 ---
 
+## 🌐 Connect with Me
+
+<p align="left">
+<a href="https://github.com/shoiti26x"><img src="https://img.icons8.com/color/48/github.png" width="30" alt="GitHub" title="GitHub"></a>
+<a href="https://www.linkedin.com/in/shoiti-tokunaga"><img src="https://img.icons8.com/color/48/linkedin.png" width="30" alt="LinkedIn" title="LinkedIn"></a>
+<a href="mailto:shoitiwork@gmail.com"><img src="https://img.icons8.com/color/48/gmail.png" width="30" alt="Email" title="Email"></a>
+</p>
+
+---
+
 ## 🚀 Featured Projects
 
 | Project | What it does | Stack |
@@ -20,6 +30,43 @@ I enjoy building practical projects, solving problems, and continuously improvin
 | [**chat-bot-ia**](https://github.com/shoiti26x/chat-bot-ia) | AI chatbot with an assistant mode and a job interview simulator that asks questions, grades the answers and gives feedback | Python · Streamlit · Gemini API · unittest · GitHub Actions |
 | [**automacao-bot**](https://github.com/shoiti26x/automacao-bot) | Bot that registers hundreds of products from a CSV into a web system, with data validation and live progress | Python · PyAutoGUI · Pandas |
 | [**analise-dados-py**](https://github.com/shoiti26x/analise-dados-py) | Churn analysis of 50k customers: found the 3 main cancellation drivers and estimated a drop from 56.8% to 18.4% | Python · Pandas · Plotly · Jupyter |
+
+---
+
+## 🧰 Tech Stack
+
+**AI & Data**  
+Generative AI · LLM APIs (Google Gemini) · Data analysis · Automation
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" title="Python" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="40" title="Streamlit" alt="Streamlit"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" title="FastAPI" alt="FastAPI"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" title="Pandas" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg" width="40" title="Plotly" alt="Plotly"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="40" title="Jupyter" alt="Jupyter"/>
+  <img src="https://img.icons8.com/color/48/power-bi.png" width="40" title="Power BI" alt="Power BI"/>
+</p>
+
+**Databases & Web**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" title="MySQL" alt="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" title="HTML5" alt="HTML5"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" title="CSS3" alt="CSS3"/>
+</p>
+
+**Tools & Environment**
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" title="Git" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" title="GitHub" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="40" title="GitHub Actions" alt="GitHub Actions"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" title="Visual Studio Code" alt="Visual Studio Code"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40" title="Postman" alt="Postman"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" title="Linux" alt="Linux"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Fedora_logo.svg" width="40" title="Fedora" alt="Fedora"/>
+</p>
 
 ---
 
@@ -31,86 +78,9 @@ I enjoy building practical projects, solving problems, and continuously improvin
 
 ---
 
-## 🌐 Connect with Me
-
-<p align="left">
-<a href="https://github.com/shoiti26x"><img src="https://img.icons8.com/color/48/github.png" width="30" alt="GitHub" title="GitHub"></a>
-<a href="https://www.linkedin.com/in/shoiti-tokunaga"><img src="https://img.icons8.com/color/48/linkedin.png" width="30" alt="LinkedIn" title="LinkedIn"></a>
-<a href="mailto:shoitiwork@gmail.com"><img src="https://img.icons8.com/color/48/gmail.png" width="30" alt="Email" title="Email"></a>
-</p>
-
-
----
-
 ## 📊 Contribution Activity
 
 ![snake gif](https://raw.githubusercontent.com/shoiti26x/shoiti26x/output/github-contribution-grid-snake-dark.svg)
-
----
-
-## 💻 Languages
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" title="Python" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" title="HTML5" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" title="CSS3" alt="CSS3"/>
-</p>
-
----
-
-## 🛠️ Tools
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" title="Git" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" title="GitHub" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" title="Visual Studio Code" alt="Visual Studio Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40" title="Postman" alt="Postman"/>
-</p>
-
----
-
-## ⚙️ Backend
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" title="MySQL" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" title="FastAPI" alt="FastAPI"/>
-</p>
-
----
-
-## 📊 Data & Automation
-
-<p align="left">
-  <img src="https://img.icons8.com/color/48/power-bi.png" width="40" title="Power BI" alt="Power BI"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" title="Pandas" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/plotly/plotly-original.svg" width="40" title="Plotly" alt="Plotly"/>
-</p>
-
----
-
-## 🐧 Environment
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" title="Linux" alt="Linux"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Fedora_logo.svg" width="40" title="Fedora" alt="Fedora"/>
-</p>
-
----
-
-## 🎯 Core Technologies
-
-- Python
-- Generative AI & LLM APIs (Gemini)
-- Streamlit
-- FastAPI
-- Pandas & Plotly
-- SQL & MySQL
-- REST APIs
-- Automated testing & CI (GitHub Actions)
-- Git & GitHub
-- Linux (Fedora)
-- Object-Oriented Programming
-- Clean Code
 
 ---
 
