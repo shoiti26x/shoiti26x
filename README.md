@@ -2,7 +2,7 @@
 
 <img align="right" top="0" height="190" src="https://i.pinimg.com/originals/12/0c/de/120cde594fc60421bd5b871dc5c18a55.gif"/>
 
-🤖 **Software Engineering Student | Python · AI · Linux**  
+🤖 **Software Engineering Student | Python · AI · Automation**  
 🇧🇷 São Paulo, Brazil
 
 I'm a Software Engineering student focused on **Python** and **Artificial Intelligence**, especially **generative AI** and **automation**. I like turning repetitive work into code that runs on its own.
@@ -101,7 +101,6 @@ I enjoy building practical projects, solving problems, and continuously improvin
 
 - Python
 - Generative AI & LLM APIs (Gemini)
-- Linux (Fedora)
 - Streamlit
 - FastAPI
 - Pandas & Plotly
@@ -109,6 +108,7 @@ I enjoy building practical projects, solving problems, and continuously improvin
 - REST APIs
 - Automated testing & CI (GitHub Actions)
 - Git & GitHub
+- Linux (Fedora)
 - Object-Oriented Programming
 - Clean Code
 
