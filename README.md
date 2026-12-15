@@ -2,16 +2,32 @@
 
 <img align="right" top="0" height="190" src="https://i.pinimg.com/originals/12/0c/de/120cde594fc60421bd5b871dc5c18a55.gif"/>
 
-🚀 **Backend Developer | Python & Java**  
-🇧🇷 Brazil
+🤖 **Software Engineering Student | Python · AI · Automation**  
+🇧🇷 São Paulo, Brazil
 
-I'm focused on backend development, with **Python** as my main language for automation and data analysis, alongside **Java** and **Spring Boot** for backend applications and APIs.
+I'm a Software Engineering student focused on **Python** and **Artificial Intelligence**, especially **generative AI** and **automation**. I like turning repetitive work into code that runs on its own.
 
-I have experience with **databases, REST APIs, data analysis, automation, Git, and software development fundamentals**.
-
-I also have knowledge of **HTML and CSS** for building modern web interfaces.
+I have experience with **LLM APIs (Google Gemini)**, **Streamlit**, **data analysis**, **automation**, **SQL**, **Git**, and automated testing, plus a backend foundation in **Java** and **Spring Boot**.
 
 I enjoy building practical projects, solving problems, and continuously improving my technical skills.
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**chat-bot-ia**](https://github.com/shoiti26x/chat-bot-ia) | AI chatbot with an assistant mode and a job interview simulator that asks questions, grades the answers and gives feedback | Python · Streamlit · Gemini API · unittest · GitHub Actions |
+| [**automacao-bot**](https://github.com/shoiti26x/automacao-bot) | Bot that registers hundreds of products from a CSV into a web system, with data validation and live progress | Python · PyAutoGUI · Pandas |
+| [**analise-dados-py**](https://github.com/shoiti26x/analise-dados-py) | Churn analysis of 50k customers: found the 3 main cancellation drivers and estimated a drop from 56.8% to 18.4% | Python · Pandas · Plotly · Jupyter |
+
+---
+
+## 🌱 Currently Learning
+
+- **RAG** (Retrieval-Augmented Generation) and **FastAPI**, building an AI contract analyzer
+- **Cybersecurity** fundamentals: social engineering, networks and Linux
+- **English**, aiming for C1
 
 ---
 
@@ -87,20 +103,18 @@ I enjoy building practical projects, solving problems, and continuously improvin
 ## 🎯 Core Technologies
 
 - Python
-- Java
-- SQL
-- Spring Boot
+- Generative AI & LLM APIs (Gemini)
+- Streamlit
+- FastAPI
+- Pandas & Plotly
+- SQL & MySQL
+- Java & Spring Boot
 - REST APIs
-- MySQL
-- Pandas
-- Power BI
-- Plotly
+- Automated testing & CI (GitHub Actions)
 - Git & GitHub
-- Linux
-- Fedora
+- Linux (Fedora)
 - Object-Oriented Programming
 - Clean Code
-- Software Architecture
 
 ---
 
